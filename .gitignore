@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+dist/
+
+# Production
+build/
+*.log
+
+# Testing
+coverage/
+*.lcov
+
+# Environment variables
+
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# TypeScript
+*.tsbuildinfo
+
+# Next.js specific
+.vercel/
+.next/
+env/
+*__pycache__/
+.venv/
+toolsuite_backend/apps/link_safety/__pycache__/
+toolsuite_backend/apps/users/__pycache__/
+toolsuite_backend/toolsuite_backend/__pycache__/
+toolsuite_backend/apps/feature_management/__pycache__/
+toolsuite_backend/apps/file_converter/__pycache__/

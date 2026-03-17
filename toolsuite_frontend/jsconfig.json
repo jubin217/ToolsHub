@@ -1,0 +1,13 @@
+{
+	"compilerOptions": {
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["./*"],
+			"@/components/*": ["./app/components/*"],
+			"@/lib/*": ["./app/lib/*"],
+			"@/contexts/*": ["./contexts/*"]
+		}
+	},
+	"include": ["**/*"],
+	"exclude": ["node_modules"]
+}
